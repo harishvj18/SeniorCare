@@ -1,0 +1,7 @@
+# Raw dataset files are large and must not be committed
+data/raw/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.streamlit/secrets.toml
